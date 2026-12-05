@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "nice-skills",
-      "description": "三个日常 skill：get-it-done（落地交付，GitHub 项目保证 CI 全绿并提 PR）、write-article（客观朴素的科普/描述性文章，支持微信公众号图文）、bilingual-pdf-reader（英文 PDF 转逐段中英对照精读稿，带生词音标与释义）",
+      "description": "三个日常 skill：get-it-done（落地交付，GitHub 项目保证 CI 全绿并提 PR）、write-article（客观朴素的科普/描述性文章，支持明亮多彩的公众号配图和逐条换行的文末链接）、bilingual-pdf-reader（英文 PDF 转逐段中英对照精读稿，带生词音标与释义）",
       "source": "./",
       "strict": false,
       "skills": [

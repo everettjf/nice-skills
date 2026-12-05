@@ -18,6 +18,7 @@
 
 ### 变更
 
+- `write-article`：正文直接陈述事实，删去对文章自身风格的评价。公众号配图下方不加说明，图片署名移至文末。文末链接逐条另起一段。配图采用明亮、多彩的配色，架构图沿主要链路横向排列矮宽矩形。
 - `get-it-done` 与 `write-article` 的 `description` 补充触发词：「搞定开发」「落地这个项目 / 计划 / 方案」「把这个需求做出来 / 实现」「写一篇微信公众号文章」「公众号推文」等；README 表格的「触发示例」同步更新。
 - 新增 `AGENTS.md`：本仓库自己的 agent 约定（改 skill 要同步 `description` 触发词、跑校验、同步 marketplace.json / README / CHANGELOG、新增 skill 流程等）。
 
